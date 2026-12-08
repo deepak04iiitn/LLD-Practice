@@ -1,0 +1,1 @@
+User will come -> and say I want this movie, this show , in this theater -> after that user will see the empty seats -> select and apply hold on any of them -> proceed with the payment -> if payment successfull, seat confirmed and hold released
